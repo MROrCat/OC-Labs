@@ -16,7 +16,7 @@ def print_mem(stage, prev_faults=0, elapsed_ms=0.0):
     return faults
 
 PAGE_SIZE = mmap.PAGESIZE
-SIZE = 256 * 1024 * 1024  # 256 МиБ
+SIZE = 256 * 1024 * 1024 
 
 faults = print_mem("1. Начало")
 
